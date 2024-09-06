@@ -1,5 +1,6 @@
 # Cambridge CC Fastest Times
 Simon Bond
+2024
 
 <script src="webpage_files/libs/kePrint-0.0.1/kePrint.js"></script>
 <link href="webpage_files/libs/lightable-0.0.1/lightable.css" rel="stylesheet" />
@@ -18,15 +19,13 @@ distances. Checking by hand is time consuming, so I wrote this code.
 
 # Results
 
-This document was generated on 2024-09-04 18:58:51.043893 .
-
 | distance | Time     | First Name | Last Name | Position | url                                                              |
 |:---------|:---------|:-----------|:----------|:---------|:-----------------------------------------------------------------|
 | 10 miles | 00:17:44 | Piotr      | Zulawski  | 1        | <https://www.cyclingtimetrials.org.uk/race-results/27134#anchor> |
 | 10 miles | 00:17:53 | Piotr      | Zulawski  | 1        | <https://www.cyclingtimetrials.org.uk/race-results/27123#anchor> |
 | 10 miles | 00:17:53 | Piotr      | Zulawski  | 1        | <https://www.cyclingtimetrials.org.uk/race-results/27119#anchor> |
 | 10 miles | 00:18:05 | Piotr      | Zulawski  | 1        | <https://www.cyclingtimetrials.org.uk/race-results/27281#anchor> |
-| 10 miles | 00:18:33 | Piotr      | Zulawski  | 2        | <https://www.cyclingtimetrials.org.uk/race-results/27310#anchor> |
+| 10 miles | 00:18:30 | Piotr      | Zulawski  | 3        | <https://www.cyclingtimetrials.org.uk/race-results/27287#anchor> |
 | 25 miles | 00:51:14 | Adam       | Fisher    | 19       | <https://www.cyclingtimetrials.org.uk/race-results/27279#anchor> |
 | 25 miles | 00:58:03 | Chris      | Dyason    | 75       | <https://www.cyclingtimetrials.org.uk/race-results/27279#anchor> |
 | 25 miles | 00:58:40 | Chris      | Owen      | 10       | <https://www.cyclingtimetrials.org.uk/race-results/27100#anchor> |
@@ -37,6 +36,8 @@ This document was generated on 2024-09-04 18:58:51.043893 .
 | 50 miles | 1:55:18  | Chris      | Owen      | 49       | <https://www.cyclingtimetrials.org.uk/race-results/27274#anchor> |
 | 50 miles | 2:01:00  | Chris      | Owen      | 52       | <https://www.cyclingtimetrials.org.uk/race-results/27181#anchor> |
 | 50 miles | 2:04:27  | Chris      | Dyason    | 49       | <https://www.cyclingtimetrials.org.uk/race-results/27275#anchor> |
+
+This document was generated on 2024-09-06 08:38:40.477401 .
 
 # Data
 
