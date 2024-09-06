@@ -2,8 +2,10 @@
 Simon Bond
 2024
 
-<script src="webpage_files/libs/kePrint-0.0.1/kePrint.js"></script>
-<link href="webpage_files/libs/lightable-0.0.1/lightable.css" rel="stylesheet" />
+<script src="webpage_files/libs/kePrint-0.0.1/kePrint.js"></script>
+
+<link href="webpage_files/libs/lightable-0.0.1/lightable.css" rel="stylesheet" />
+
 
 
 # Purpose
