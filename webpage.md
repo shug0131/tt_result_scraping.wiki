@@ -29,15 +29,15 @@ distances. Checking by hand is time consuming, so I wrote this code.
 | 25 miles | 00:51:14 | Adam | Fisher | 19 | <https://www.cyclingtimetrials.org.uk/race-results/27279#anchor> |
 | 25 miles | 00:52:34 | Chris | Owen | 15 | <https://www.cyclingtimetrials.org.uk/race-results/27293#anchor> |
 | 25 miles | 00:54:39 | Adam | Fisher | 33 | <https://www.cyclingtimetrials.org.uk/race-results/27293#anchor> |
-| 25 miles | 00:58:03 | Chris | Dyason | 75 | <https://www.cyclingtimetrials.org.uk/race-results/27279#anchor> |
-| 25 miles | 00:58:40 | Chris | Owen | 10 | <https://www.cyclingtimetrials.org.uk/race-results/27100#anchor> |
+| 25 miles | 00:54:47 | Adam | Fisher | 16 | <https://www.cyclingtimetrials.org.uk/race-results/27150#anchor> |
+| 25 miles | 00:56:11 | Robert | Watson | 25 | <https://www.cyclingtimetrials.org.uk/race-results/27150#anchor> |
 | 50 miles | 1:52:08 | Timothy | Welsh | 11 | <https://www.cyclingtimetrials.org.uk/race-results/27132#anchor> |
 | 50 miles | 1:54:57 | Chris | Owen | 3 | <https://www.cyclingtimetrials.org.uk/race-results/26277#anchor> |
 | 50 miles | 1:55:18 | Chris | Owen | 49 | <https://www.cyclingtimetrials.org.uk/race-results/27274#anchor> |
 | 50 miles | 2:01:00 | Chris | Owen | 52 | <https://www.cyclingtimetrials.org.uk/race-results/27181#anchor> |
 | 50 miles | 2:04:27 | Chris | Dyason | 49 | <https://www.cyclingtimetrials.org.uk/race-results/27275#anchor> |
 
-This document was generated on 2024-09-23 03:34:20.812422 .
+This document was generated on 2024-09-30 03:38:50.06603 .
 
 # Data
 
