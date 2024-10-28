@@ -37,7 +37,7 @@ distances. Checking by hand is time consuming, so I wrote this code.
 | 50 miles | 2:01:00 | Chris | Owen | 52 | <https://www.cyclingtimetrials.org.uk/race-results/27181#anchor> |
 | 50 miles | 2:04:27 | Chris | Dyason | 49 | <https://www.cyclingtimetrials.org.uk/race-results/27275#anchor> |
 
-This document was generated on 2024-10-23 12:06:09.647214 .
+This document was generated on 2024-10-28 02:38:19.318723 .
 
 # Data
 
