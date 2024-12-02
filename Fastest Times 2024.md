@@ -5,7 +5,6 @@ Simon Bond
 <script src="webpage_files/libs/kePrint-0.0.1/kePrint.js"></script>
 <link href="webpage_files/libs/lightable-0.0.1/lightable.css" rel="stylesheet" />
 
-
 # Purpose
 
 This is the output from an automated check of results on
@@ -37,7 +36,7 @@ distances. Checking by hand is time consuming, so I wrote this code.
 | 50 miles | 2:01:00 | Chris | Owen | 52 | <https://www.cyclingtimetrials.org.uk/race-results/27181#anchor> |
 | 50 miles | 2:04:27 | Chris | Dyason | 49 | <https://www.cyclingtimetrials.org.uk/race-results/27275#anchor> |
 
-This document was generated on 2024-11-25 02:42:15.528269 .
+This document was generated on 2024-12-02 02:46:42.200956 .
 
 # Data
 
